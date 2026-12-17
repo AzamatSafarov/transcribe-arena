@@ -1,0 +1,4946 @@
+[
+  {
+    "id": "handy-computer/parakeet-unified-en-0.6b-gguf",
+    "slug": "parakeet-unified-en-0.6b",
+    "name": "Parakeet Unified EN 0.6B",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "0.6B",
+    "description": "Fast, accurate live English transcription",
+    "base_model": "nvidia/parakeet-unified-en-0.6b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": true,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 79,
+    "accuracy_score": 90,
+    "recommended": true,
+    "recommended_rank": 1,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "parakeet-unified-en-0.6b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 477274496
+      },
+      {
+        "filename": "parakeet-unified-en-0.6b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 540795264
+      },
+      {
+        "filename": "parakeet-unified-en-0.6b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 602191232
+      },
+      {
+        "filename": "parakeet-unified-en-0.6b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 731357568
+      },
+      {
+        "filename": "parakeet-unified-en-0.6b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1239114240
+      },
+      {
+        "filename": "parakeet-unified-en-0.6b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 2473323520
+      }
+    ],
+    "primary_file_size_bytes": 731357568,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Live / streaming",
+      "Highest accuracy",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf",
+    "slug": "nemotron-3.5-asr-streaming-0.6b",
+    "name": "Nemotron Streaming 3.5",
+    "family": "nemotron",
+    "architecture": "parakeet",
+    "parameters": "0.6B",
+    "description": "Live multilingual transcription across 28 languages",
+    "base_model": "nvidia/nemotron-3.5-asr-streaming-0.6b",
+    "license": "other",
+    "language_count": 28,
+    "languages": [
+      "en",
+      "es",
+      "fr",
+      "it",
+      "pt",
+      "nl",
+      "de",
+      "tr",
+      "ru",
+      "ar",
+      "hi",
+      "ja",
+      "ko",
+      "vi",
+      "uk",
+      "pl",
+      "sv",
+      "cs",
+      "nb",
+      "da",
+      "bg",
+      "fi",
+      "hr",
+      "sk",
+      "zh",
+      "hu",
+      "ro",
+      "et"
+    ],
+    "capabilities": {
+      "streaming": true,
+      "translate": false,
+      "lang_detect": true,
+      "timestamps": "token"
+    },
+    "speed_score": 84,
+    "accuracy_score": 82,
+    "recommended": true,
+    "recommended_rank": 2,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "nemotron-3.5-asr-streaming-0.6b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 495831520
+      },
+      {
+        "filename": "nemotron-3.5-asr-streaming-0.6b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 559647200
+      },
+      {
+        "filename": "nemotron-3.5-asr-streaming-0.6b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 621356512
+      },
+      {
+        "filename": "nemotron-3.5-asr-streaming-0.6b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 751094240
+      },
+      {
+        "filename": "nemotron-3.5-asr-streaming-0.6b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1277750240
+      },
+      {
+        "filename": "nemotron-3.5-asr-streaming-0.6b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 2552277984
+      }
+    ],
+    "primary_file_size_bytes": 751094240,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Live / streaming",
+      "Auto language detect",
+      "Multilingual",
+      "Fast",
+      "Streaming multilingual transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/canary-180m-flash-gguf",
+    "slug": "canary-180m-flash",
+    "name": "Canary 180M Flash",
+    "family": "canary",
+    "architecture": "canary",
+    "parameters": "180M",
+    "description": "Tiny and instant, runs well on any hardware",
+    "base_model": "nvidia/canary-180m-flash",
+    "license": "cc-by-4.0",
+    "language_count": 4,
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 98,
+    "accuracy_score": 88,
+    "recommended": true,
+    "recommended_rank": 3,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "canary-180m-flash-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 139223744
+      },
+      {
+        "filename": "canary-180m-flash-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 158704320
+      },
+      {
+        "filename": "canary-180m-flash-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 176291520
+      },
+      {
+        "filename": "canary-180m-flash-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 218447552
+      },
+      {
+        "filename": "canary-180m-flash-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 381632192
+      },
+      {
+        "filename": "canary-180m-flash-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 756498112
+      }
+    ],
+    "primary_file_size_bytes": 218447552,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Speech translation",
+      "Fastest / low latency"
+    ]
+  },
+  {
+    "id": "handy-computer/cohere-transcribe-03-2026-gguf",
+    "slug": "cohere-transcribe-03-2026",
+    "name": "Cohere Transcribe",
+    "family": "cohere",
+    "architecture": "cohere_asr",
+    "parameters": "2.0B",
+    "description": "Highest accuracy, 14 languages, slower",
+    "base_model": "CohereLabs/cohere-transcribe-03-2026",
+    "license": "apache-2.0",
+    "language_count": 14,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl",
+      "el",
+      "ar",
+      "ja",
+      "zh",
+      "vi",
+      "ko"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 63,
+    "accuracy_score": 92,
+    "recommended": true,
+    "recommended_rank": 4,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "cohere-transcribe-03-2026-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 1558162944
+      },
+      {
+        "filename": "cohere-transcribe-03-2026-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1770270208
+      },
+      {
+        "filename": "cohere-transcribe-03-2026-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1972524544
+      },
+      {
+        "filename": "cohere-transcribe-03-2026-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 2410655232
+      },
+      {
+        "filename": "cohere-transcribe-03-2026-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 4105263104
+      },
+      {
+        "filename": "cohere-transcribe-03-2026-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 4106644992
+      }
+    ],
+    "primary_file_size_bytes": 1770270208,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Multilingual",
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-medium-gguf",
+    "slug": "whisper-medium",
+    "name": "Whisper Medium",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "764M",
+    "description": "Broadest language, but may run a bit slow",
+    "base_model": "openai/whisper-medium",
+    "license": "apache-2.0",
+    "language_count": 99,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 42,
+    "accuracy_score": 84,
+    "recommended": true,
+    "recommended_rank": 5,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-medium-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 504102848
+      },
+      {
+        "filename": "whisper-medium-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 582746048
+      },
+      {
+        "filename": "whisper-medium-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 648019904
+      },
+      {
+        "filename": "whisper-medium-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 831538144
+      },
+      {
+        "filename": "whisper-medium-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1541931424
+      },
+      {
+        "filename": "whisper-medium-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 3057437088
+      }
+    ],
+    "primary_file_size_bytes": 831538144,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/Voxtral-Mini-4B-Realtime-2602-gguf",
+    "slug": "Voxtral-Mini-4B-Realtime-2602",
+    "name": "Voxtral Mini 4B Realtime",
+    "family": "voxtral",
+    "architecture": "voxtral_realtime",
+    "parameters": "4.8B",
+    "description": "Live multilingual, excellent on powerful machines",
+    "base_model": "mistralai/Voxtral-Mini-4B-Realtime-2602",
+    "license": "apache-2.0",
+    "language_count": 13,
+    "languages": [
+      "en",
+      "fr",
+      "es",
+      "de",
+      "ru",
+      "zh",
+      "ja",
+      "it",
+      "pt",
+      "nl",
+      "ar",
+      "hi",
+      "ko"
+    ],
+    "capabilities": {
+      "streaming": true,
+      "translate": false,
+      "lang_detect": true,
+      "timestamps": "none"
+    },
+    "speed_score": 11,
+    "accuracy_score": 87,
+    "recommended": false,
+    "recommended_rank": 6,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "Voxtral-Mini-4B-Realtime-2602-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 2830493984
+      },
+      {
+        "filename": "Voxtral-Mini-4B-Realtime-2602-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 3281439008
+      },
+      {
+        "filename": "Voxtral-Mini-4B-Realtime-2602-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 3661018912
+      },
+      {
+        "filename": "Voxtral-Mini-4B-Realtime-2602-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 4731791648
+      },
+      {
+        "filename": "Voxtral-Mini-4B-Realtime-2602-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 8868301088
+      },
+      {
+        "filename": "Voxtral-Mini-4B-Realtime-2602-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 8879114528
+      }
+    ],
+    "primary_file_size_bytes": 3281439008,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Live / streaming",
+      "Auto language detect",
+      "Multilingual",
+      "Long-form semantic transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-tdt-0.6b-v3-gguf",
+    "slug": "parakeet-tdt-0.6b-v3",
+    "name": "Parakeet TDT 0.6B v3",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "0.6B",
+    "description": "Fast and accurate. Supports 25 European languages",
+    "base_model": "nvidia/parakeet-tdt-0.6b-v3",
+    "license": "cc-by-4.0",
+    "language_count": 25,
+    "languages": [
+      "bg",
+      "hr",
+      "cs",
+      "da",
+      "nl",
+      "en",
+      "et",
+      "fi",
+      "fr",
+      "de",
+      "el",
+      "hu",
+      "it",
+      "lv",
+      "lt",
+      "mt",
+      "pl",
+      "pt",
+      "ro",
+      "ru",
+      "sk",
+      "sl",
+      "es",
+      "sv",
+      "uk"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": true,
+      "timestamps": "token"
+    },
+    "speed_score": 79,
+    "accuracy_score": 88,
+    "recommended": false,
+    "recommended_rank": 7,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "parakeet-tdt-0.6b-v3-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 485425504
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v3-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 548946272
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v3-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 610342240
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v3-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 739508576
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v3-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1255869856
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v3-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 2508435616
+      }
+    ],
+    "primary_file_size_bytes": 739508576,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Auto language detect",
+      "Multilingual",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-tdt-0.6b-v2-gguf",
+    "slug": "parakeet-tdt-0.6b-v2",
+    "name": "Parakeet TDT 0.6B v2",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "0.6B",
+    "description": "English only. The best model for English speakers",
+    "base_model": "nvidia/parakeet-tdt-0.6b-v2",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 85,
+    "accuracy_score": 89,
+    "recommended": false,
+    "recommended_rank": 8,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "parakeet-tdt-0.6b-v2-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 475491840
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v2-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 539012608
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v2-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 600408576
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v2-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 729574912
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v2-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1237334592
+      },
+      {
+        "filename": "parakeet-tdt-0.6b-v2-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 2471550272
+      }
+    ],
+    "primary_file_size_bytes": 729574912,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fast",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/Qwen3-ASR-0.6B-gguf",
+    "slug": "Qwen3-ASR-0.6B",
+    "name": "Qwen3-ASR 0.6B",
+    "family": "qwen3",
+    "architecture": "qwen3_asr",
+    "parameters": "782M",
+    "description": "Excellent multilingual model",
+    "base_model": "Qwen/Qwen3-ASR-0.6B",
+    "license": "apache-2.0",
+    "language_count": 30,
+    "languages": [
+      "zh",
+      "en",
+      "yue",
+      "ar",
+      "de",
+      "fr",
+      "es",
+      "pt",
+      "id",
+      "it",
+      "ko",
+      "ru",
+      "th",
+      "vi",
+      "ja",
+      "tr",
+      "hi",
+      "ms",
+      "nl",
+      "sv",
+      "da",
+      "fi",
+      "pl",
+      "cs",
+      "fil",
+      "fa",
+      "el",
+      "ro",
+      "hu",
+      "mk"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": true,
+      "timestamps": "none"
+    },
+    "speed_score": 63,
+    "accuracy_score": 87,
+    "recommended": false,
+    "recommended_rank": 9,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "Qwen3-ASR-0.6B-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 589560480
+      },
+      {
+        "filename": "Qwen3-ASR-0.6B-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 645356192
+      },
+      {
+        "filename": "Qwen3-ASR-0.6B-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 690417824
+      },
+      {
+        "filename": "Qwen3-ASR-0.6B-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 850423456
+      },
+      {
+        "filename": "Qwen3-ASR-0.6B-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 1571490016
+      },
+      {
+        "filename": "Qwen3-ASR-0.6B-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1579793056
+      }
+    ],
+    "primary_file_size_bytes": 850423456,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Auto language detect",
+      "Multilingual"
+    ]
+  },
+  {
+    "id": "handy-computer/Fun-ASR-MLT-Nano-2512-gguf",
+    "slug": "Fun-ASR-MLT-Nano-2512",
+    "name": "Fun-ASR Nano Multilingual",
+    "family": "fun",
+    "architecture": "funasr_nano",
+    "parameters": "985M",
+    "description": "A tiny multilingual model",
+    "base_model": "FunAudioLLM/Fun-ASR-MLT-Nano-2512",
+    "license": "other",
+    "language_count": 31,
+    "languages": [
+      "zh",
+      "en",
+      "yue",
+      "ja",
+      "ko",
+      "vi",
+      "id",
+      "th",
+      "ms",
+      "tl",
+      "ar",
+      "hi",
+      "bg",
+      "hr",
+      "cs",
+      "da",
+      "nl",
+      "et",
+      "fi",
+      "el",
+      "hu",
+      "ga",
+      "lv",
+      "lt",
+      "mt",
+      "pl",
+      "pt",
+      "ro",
+      "sk",
+      "sl",
+      "sv"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 68,
+    "accuracy_score": 89,
+    "recommended": false,
+    "recommended_rank": 10,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "Fun-ASR-MLT-Nano-2512-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 556975168
+      },
+      {
+        "filename": "Fun-ASR-MLT-Nano-2512-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 631129152
+      },
+      {
+        "filename": "Fun-ASR-MLT-Nano-2512-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 690744384
+      },
+      {
+        "filename": "Fun-ASR-MLT-Nano-2512-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 891271232
+      },
+      {
+        "filename": "Fun-ASR-MLT-Nano-2512-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 1667504192
+      },
+      {
+        "filename": "Fun-ASR-MLT-Nano-2512-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1667504192
+      }
+    ],
+    "primary_file_size_bytes": 891271232,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Multilingual"
+    ]
+  },
+  {
+    "id": "handy-computer/canary-1b-flash-gguf",
+    "slug": "canary-1b-flash",
+    "name": "Canary 1B Flash",
+    "family": "canary",
+    "architecture": "canary",
+    "parameters": "1B",
+    "description": "4-language speech-to-text with translation.",
+    "base_model": "nvidia/canary-1b-flash",
+    "license": "cc-by-4.0",
+    "language_count": 4,
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 83,
+    "accuracy_score": 90,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "canary-1b-flash-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 677141280
+      },
+      {
+        "filename": "canary-1b-flash-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 769563424
+      },
+      {
+        "filename": "canary-1b-flash-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 857603872
+      },
+      {
+        "filename": "canary-1b-flash-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1048131360
+      },
+      {
+        "filename": "canary-1b-flash-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1785657120
+      },
+      {
+        "filename": "canary-1b-flash-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 3560372000
+      }
+    ],
+    "primary_file_size_bytes": 769563424,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Highest accuracy",
+      "Fast"
+    ]
+  },
+  {
+    "id": "handy-computer/canary-1b-v2-gguf",
+    "slug": "canary-1b-v2",
+    "name": "Canary 1B v2",
+    "family": "canary",
+    "architecture": "canary",
+    "parameters": "1B",
+    "description": "25-language speech-to-text with translation.",
+    "base_model": "nvidia/canary-1b-v2",
+    "license": "cc-by-4.0",
+    "language_count": 25,
+    "languages": [
+      "bg",
+      "hr",
+      "cs",
+      "da",
+      "nl",
+      "en",
+      "et",
+      "fi",
+      "fr",
+      "de",
+      "el",
+      "hu",
+      "it",
+      "lv",
+      "lt",
+      "mt",
+      "pl",
+      "pt",
+      "ro",
+      "sk",
+      "sl",
+      "es",
+      "sv",
+      "ru",
+      "uk"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 81,
+    "accuracy_score": 88,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "canary-1b-v2-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 735476448
+      },
+      {
+        "filename": "canary-1b-v2-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 836664032
+      },
+      {
+        "filename": "canary-1b-v2-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 931986144
+      },
+      {
+        "filename": "canary-1b-v2-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1144290016
+      },
+      {
+        "filename": "canary-1b-v2-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1966111456
+      },
+      {
+        "filename": "canary-1b-v2-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 3920657120
+      }
+    ],
+    "primary_file_size_bytes": 836664032,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Multilingual",
+      "Fast"
+    ]
+  },
+  {
+    "id": "handy-computer/canary-1b-gguf",
+    "slug": "canary-1b",
+    "name": "Canary 1B",
+    "family": "canary",
+    "architecture": "canary",
+    "parameters": "1B",
+    "description": "4-language speech-to-text with translation.",
+    "base_model": "nvidia/canary-1b",
+    "license": "cc-by-nc-4.0",
+    "language_count": 4,
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 67,
+    "accuracy_score": 90,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "canary-1b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 729686848
+      },
+      {
+        "filename": "canary-1b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 837694272
+      },
+      {
+        "filename": "canary-1b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 934167616
+      },
+      {
+        "filename": "canary-1b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1162740288
+      },
+      {
+        "filename": "canary-1b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 2047537728
+      },
+      {
+        "filename": "canary-1b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 4086100544
+      }
+    ],
+    "primary_file_size_bytes": 837694272,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/canary-qwen-2.5b-gguf",
+    "slug": "canary-qwen-2.5b",
+    "name": "Canary-Qwen 2.5B",
+    "family": "canary",
+    "architecture": "canary_qwen",
+    "parameters": "2.5B",
+    "description": "English speech-to-text.",
+    "base_model": "nvidia/canary-qwen-2.5b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 40,
+    "accuracy_score": 90,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "canary-qwen-2.5b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 1737575808
+      },
+      {
+        "filename": "canary-qwen-2.5b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1983729024
+      },
+      {
+        "filename": "canary-qwen-2.5b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 2208697728
+      },
+      {
+        "filename": "canary-qwen-2.5b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 2797548928
+      },
+      {
+        "filename": "canary-qwen-2.5b-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 5076107136
+      },
+      {
+        "filename": "canary-qwen-2.5b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 5076972928
+      }
+    ],
+    "primary_file_size_bytes": 1983729024,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/Fun-ASR-Nano-2512-gguf",
+    "slug": "Fun-ASR-Nano-2512",
+    "name": "Fun-ASR Nano",
+    "family": "fun",
+    "architecture": "funasr_nano",
+    "parameters": "985M",
+    "description": "3-language speech-to-text.",
+    "base_model": "FunAudioLLM/Fun-ASR-Nano-2512",
+    "license": "other",
+    "language_count": 3,
+    "languages": [
+      "zh",
+      "en",
+      "ja"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 73,
+    "accuracy_score": 89,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "Fun-ASR-Nano-2512-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 556974848
+      },
+      {
+        "filename": "Fun-ASR-Nano-2512-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 631128832
+      },
+      {
+        "filename": "Fun-ASR-Nano-2512-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 690744064
+      },
+      {
+        "filename": "Fun-ASR-Nano-2512-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 891270912
+      },
+      {
+        "filename": "Fun-ASR-Nano-2512-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 1667503872
+      },
+      {
+        "filename": "Fun-ASR-Nano-2512-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1667503872
+      }
+    ],
+    "primary_file_size_bytes": 891270912,
+    "primary_quant": "Q8_0",
+    "use_cases": []
+  },
+  {
+    "id": "handy-computer/gigaam-v3-ctc-gguf",
+    "slug": "gigaam-v3-ctc",
+    "name": "GigaAM v3 CTC",
+    "family": "gigaam",
+    "architecture": "gigaam",
+    "parameters": "221M",
+    "description": "Russian speech-to-text with token-level timestamps.",
+    "base_model": "ai-sage/GigaAM-v3",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ru"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 98,
+    "accuracy_score": 57,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "gigaam-v3-ctc-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 182150080
+      },
+      {
+        "filename": "gigaam-v3-ctc-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 204563392
+      },
+      {
+        "filename": "gigaam-v3-ctc-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 226091968
+      },
+      {
+        "filename": "gigaam-v3-ctc-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 271803328
+      },
+      {
+        "filename": "gigaam-v3-ctc-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 448750528
+      },
+      {
+        "filename": "gigaam-v3-ctc-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 882913216
+      }
+    ],
+    "primary_file_size_bytes": 271803328,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Russian-focused ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/gigaam-v3-e2e-ctc-gguf",
+    "slug": "gigaam-v3-e2e-ctc",
+    "name": "GigaAM v3 E2E-CTC",
+    "family": "gigaam",
+    "architecture": "gigaam",
+    "parameters": "221M",
+    "description": "Russian speech-to-text with token-level timestamps.",
+    "base_model": "ai-sage/GigaAM-v3",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ru"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 98,
+    "accuracy_score": 69,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "gigaam-v3-e2e-ctc-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 182497888
+      },
+      {
+        "filename": "gigaam-v3-e2e-ctc-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 204911200
+      },
+      {
+        "filename": "gigaam-v3-e2e-ctc-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 226439776
+      },
+      {
+        "filename": "gigaam-v3-e2e-ctc-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 272151136
+      },
+      {
+        "filename": "gigaam-v3-e2e-ctc-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 449098336
+      },
+      {
+        "filename": "gigaam-v3-e2e-ctc-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 883603552
+      }
+    ],
+    "primary_file_size_bytes": 272151136,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Russian-focused ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/gigaam-v3-rnnt-gguf",
+    "slug": "gigaam-v3-rnnt",
+    "name": "GigaAM v3 RNN-T",
+    "family": "gigaam",
+    "architecture": "gigaam",
+    "parameters": "222M",
+    "description": "Russian speech-to-text with token-level timestamps.",
+    "base_model": "ai-sage/GigaAM-v3",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ru"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 96,
+    "accuracy_score": 58,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "gigaam-v3-rnnt-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 183246752
+      },
+      {
+        "filename": "gigaam-v3-rnnt-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 205690784
+      },
+      {
+        "filename": "gigaam-v3-rnnt-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 227252000
+      },
+      {
+        "filename": "gigaam-v3-rnnt-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 273022880
+      },
+      {
+        "filename": "gigaam-v3-rnnt-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 451084832
+      },
+      {
+        "filename": "gigaam-v3-rnnt-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 887573536
+      }
+    ],
+    "primary_file_size_bytes": 273022880,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Russian-focused ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/gigaam-v3-e2e-rnnt-gguf",
+    "slug": "gigaam-v3-e2e-rnnt",
+    "name": "GigaAM v3 E2E-RNN-T",
+    "family": "gigaam",
+    "architecture": "gigaam",
+    "parameters": "223M",
+    "description": "Russian speech-to-text with token-level timestamps.",
+    "base_model": "ai-sage/GigaAM-v3",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ru"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 94,
+    "accuracy_score": 70,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "gigaam-v3-e2e-rnnt-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 183948704
+      },
+      {
+        "filename": "gigaam-v3-e2e-rnnt-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 206392736
+      },
+      {
+        "filename": "gigaam-v3-e2e-rnnt-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 227953952
+      },
+      {
+        "filename": "gigaam-v3-e2e-rnnt-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 273724832
+      },
+      {
+        "filename": "gigaam-v3-e2e-rnnt-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 452381408
+      },
+      {
+        "filename": "gigaam-v3-e2e-rnnt-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 890138592
+      }
+    ],
+    "primary_file_size_bytes": 273724832,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Russian-focused ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/granite-speech-4.1-2b-nar-gguf",
+    "slug": "granite-speech-4.1-2b-nar",
+    "name": "Granite Speech 4.1 2B NAR",
+    "family": "granite",
+    "architecture": "granite_speech_nar",
+    "parameters": "2.3B",
+    "description": "5-language speech-to-text.",
+    "base_model": "ibm-granite/granite-speech-4.1-2b-nar",
+    "license": "apache-2.0",
+    "language_count": 5,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "pt"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 37,
+    "accuracy_score": 92,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "granite-speech-4.1-2b-nar-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 1560008832
+      },
+      {
+        "filename": "granite-speech-4.1-2b-nar-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1782089344
+      },
+      {
+        "filename": "granite-speech-4.1-2b-nar-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1977417568
+      },
+      {
+        "filename": "granite-speech-4.1-2b-nar-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 2498105472
+      },
+      {
+        "filename": "granite-speech-4.1-2b-nar-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 4514736032
+      },
+      {
+        "filename": "granite-speech-4.1-2b-nar-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 4515792768
+      }
+    ],
+    "primary_file_size_bytes": 1782089344,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/granite-4.0-1b-speech-gguf",
+    "slug": "granite-4.0-1b-speech",
+    "name": "Granite Speech 4.0 1B",
+    "family": "granite",
+    "architecture": "granite_speech",
+    "parameters": "2.3B",
+    "description": "6-language speech-to-text with translation.",
+    "base_model": "ibm-granite/granite-4.0-1b-speech",
+    "license": "apache-2.0",
+    "language_count": 6,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "pt",
+      "ja"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 31,
+    "accuracy_score": 91,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "granite-4.0-1b-speech-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 1602904800
+      },
+      {
+        "filename": "granite-4.0-1b-speech-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1829704544
+      },
+      {
+        "filename": "granite-4.0-1b-speech-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 2024967936
+      },
+      {
+        "filename": "granite-4.0-1b-speech-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 2559878848
+      },
+      {
+        "filename": "granite-4.0-1b-speech-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 4631640064
+      },
+      {
+        "filename": "granite-4.0-1b-speech-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 4632623104
+      }
+    ],
+    "primary_file_size_bytes": 1829704544,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/granite-speech-4.1-2b-gguf",
+    "slug": "granite-speech-4.1-2b",
+    "name": "Granite Speech 4.1 2B",
+    "family": "granite",
+    "architecture": "granite_speech",
+    "parameters": "2.3B",
+    "description": "6-language speech-to-text with translation.",
+    "base_model": "ibm-granite/granite-speech-4.1-2b",
+    "license": "apache-2.0",
+    "language_count": 6,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "pt",
+      "ja"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 30,
+    "accuracy_score": 92,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "granite-speech-4.1-2b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 1602904800
+      },
+      {
+        "filename": "granite-speech-4.1-2b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1829704544
+      },
+      {
+        "filename": "granite-speech-4.1-2b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 2024967936
+      },
+      {
+        "filename": "granite-speech-4.1-2b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 2559878848
+      },
+      {
+        "filename": "granite-speech-4.1-2b-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 4631640064
+      },
+      {
+        "filename": "granite-speech-4.1-2b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 4632623104
+      }
+    ],
+    "primary_file_size_bytes": 1829704544,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/granite-speech-4.1-2b-plus-gguf",
+    "slug": "granite-speech-4.1-2b-plus",
+    "name": "Granite Speech 4.1 2B Plus",
+    "family": "granite",
+    "architecture": "granite_speech",
+    "parameters": "2.1B",
+    "description": "5-language speech-to-text with word-level timestamps.",
+    "base_model": "ibm-granite/granite-speech-4.1-2b-plus",
+    "license": "apache-2.0",
+    "language_count": 5,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "pt"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "word"
+    },
+    "speed_score": 29,
+    "accuracy_score": 90,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "granite-speech-4.1-2b-plus-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 1489663424
+      },
+      {
+        "filename": "granite-speech-4.1-2b-plus-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1691297088
+      },
+      {
+        "filename": "granite-speech-4.1-2b-plus-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1859821504
+      },
+      {
+        "filename": "granite-speech-4.1-2b-plus-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 2345973152
+      },
+      {
+        "filename": "granite-speech-4.1-2b-plus-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 4228988768
+      },
+      {
+        "filename": "granite-speech-4.1-2b-plus-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 4229971808
+      }
+    ],
+    "primary_file_size_bytes": 1691297088,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/medasr-gguf",
+    "slug": "medasr",
+    "name": "MedASR",
+    "family": "medasr",
+    "architecture": "medasr",
+    "parameters": "105M",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "google/medasr",
+    "license": "other",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 100,
+    "accuracy_score": 30,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "medasr-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 83082432
+      },
+      {
+        "filename": "medasr-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 94239936
+      },
+      {
+        "filename": "medasr-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 106094784
+      },
+      {
+        "filename": "medasr-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 127712448
+      },
+      {
+        "filename": "medasr-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 211455168
+      },
+      {
+        "filename": "medasr-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 421301440
+      }
+    ],
+    "primary_file_size_bytes": 127712448,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-tiny-gguf",
+    "slug": "moonshine-tiny",
+    "name": "Moonshine Tiny",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "27M",
+    "description": "English speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-tiny",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 74,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-tiny-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 35466912
+      },
+      {
+        "filename": "moonshine-tiny-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 59244192
+      },
+      {
+        "filename": "moonshine-tiny-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 109969056
+      }
+    ],
+    "primary_file_size_bytes": 35466912,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-streaming-tiny-gguf",
+    "slug": "moonshine-streaming-tiny",
+    "name": "Moonshine Streaming Tiny",
+    "family": "moonshine",
+    "architecture": "moonshine_streaming",
+    "parameters": "44M",
+    "description": "English speech-to-text with streaming.",
+    "base_model": "UsefulSensors/moonshine-streaming-tiny",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": true,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 74,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-streaming-tiny-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 50462816
+      },
+      {
+        "filename": "moonshine-streaming-tiny-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 89784416
+      },
+      {
+        "filename": "moonshine-streaming-tiny-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 177817696
+      }
+    ],
+    "primary_file_size_bytes": 50462816,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Live / streaming",
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-tiny-vi-gguf",
+    "slug": "moonshine-tiny-vi",
+    "name": "Moonshine Tiny (Vietnamese)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "27M",
+    "description": "Vietnamese speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-tiny-vi",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "vi"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 42,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-tiny-vi-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 35466944
+      },
+      {
+        "filename": "moonshine-tiny-vi-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 59244224
+      },
+      {
+        "filename": "moonshine-tiny-vi-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 109969088
+      }
+    ],
+    "primary_file_size_bytes": 35466944,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-tiny-uk-gguf",
+    "slug": "moonshine-tiny-uk",
+    "name": "Moonshine Tiny (Ukrainian)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "27M",
+    "description": "Ukrainian speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-tiny-uk",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "uk"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 28,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-tiny-uk-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 35466944
+      },
+      {
+        "filename": "moonshine-tiny-uk-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 59244224
+      },
+      {
+        "filename": "moonshine-tiny-uk-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 109969088
+      }
+    ],
+    "primary_file_size_bytes": 35466944,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-tiny-ko-gguf",
+    "slug": "moonshine-tiny-ko",
+    "name": "Moonshine Tiny (Korean)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "27M",
+    "description": "Korean speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-tiny-ko",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ko"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 55,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-tiny-ko-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 35466944
+      },
+      {
+        "filename": "moonshine-tiny-ko-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 59244224
+      },
+      {
+        "filename": "moonshine-tiny-ko-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 109969088
+      }
+    ],
+    "primary_file_size_bytes": 35466944,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-tiny-zh-gguf",
+    "slug": "moonshine-tiny-zh",
+    "name": "Moonshine Tiny (Chinese)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "27M",
+    "description": "Chinese speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-tiny-zh",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "zh"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 40,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-tiny-zh-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 35466944
+      },
+      {
+        "filename": "moonshine-tiny-zh-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 59244224
+      },
+      {
+        "filename": "moonshine-tiny-zh-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 109969088
+      }
+    ],
+    "primary_file_size_bytes": 35466944,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-tiny-ar-gguf",
+    "slug": "moonshine-tiny-ar",
+    "name": "Moonshine Tiny (Arabic)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "27M",
+    "description": "Arabic speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-tiny-ar",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ar"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 17,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-tiny-ar-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 35466944
+      },
+      {
+        "filename": "moonshine-tiny-ar-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 59244224
+      },
+      {
+        "filename": "moonshine-tiny-ar-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 109969088
+      }
+    ],
+    "primary_file_size_bytes": 35466944,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-tiny-ja-gguf",
+    "slug": "moonshine-tiny-ja",
+    "name": "Moonshine Tiny (Japanese)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "27M",
+    "description": "Japanese speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-tiny-ja",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ja"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 100,
+    "accuracy_score": 41,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-tiny-ja-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 35466944
+      },
+      {
+        "filename": "moonshine-tiny-ja-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 59244224
+      },
+      {
+        "filename": "moonshine-tiny-ja-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 109969088
+      }
+    ],
+    "primary_file_size_bytes": 35466944,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-base-gguf",
+    "slug": "moonshine-base",
+    "name": "Moonshine Base",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "62M",
+    "description": "English speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-base",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 99,
+    "accuracy_score": 80,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-base-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 77476480
+      },
+      {
+        "filename": "moonshine-base-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 131789440
+      },
+      {
+        "filename": "moonshine-base-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 247657088
+      }
+    ],
+    "primary_file_size_bytes": 77476480,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-base-ar-gguf",
+    "slug": "moonshine-base-ar",
+    "name": "Moonshine Base (Arabic)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "62M",
+    "description": "Arabic speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-base-ar",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ar"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 99,
+    "accuracy_score": 20,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-base-ar-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 77476480
+      },
+      {
+        "filename": "moonshine-base-ar-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 131789440
+      },
+      {
+        "filename": "moonshine-base-ar-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 247657088
+      }
+    ],
+    "primary_file_size_bytes": 77476480,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-base-ko-gguf",
+    "slug": "moonshine-base-ko",
+    "name": "Moonshine Base (Korean)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "62M",
+    "description": "Korean speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-base-ko",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ko"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 99,
+    "accuracy_score": 58,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-base-ko-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 77476480
+      },
+      {
+        "filename": "moonshine-base-ko-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 131789440
+      },
+      {
+        "filename": "moonshine-base-ko-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 247657088
+      }
+    ],
+    "primary_file_size_bytes": 77476480,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-base-uk-gguf",
+    "slug": "moonshine-base-uk",
+    "name": "Moonshine Base (Ukrainian)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "62M",
+    "description": "Ukrainian speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-base-uk",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "uk"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 99,
+    "accuracy_score": 38,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-base-uk-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 77476512
+      },
+      {
+        "filename": "moonshine-base-uk-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 131789472
+      },
+      {
+        "filename": "moonshine-base-uk-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 247657120
+      }
+    ],
+    "primary_file_size_bytes": 77476512,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-base-ja-gguf",
+    "slug": "moonshine-base-ja",
+    "name": "Moonshine Base (Japanese)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "62M",
+    "description": "Japanese speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-base-ja",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "ja"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 99,
+    "accuracy_score": 50,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-base-ja-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 77476480
+      },
+      {
+        "filename": "moonshine-base-ja-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 131789440
+      },
+      {
+        "filename": "moonshine-base-ja-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 247657088
+      }
+    ],
+    "primary_file_size_bytes": 77476480,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-base-vi-gguf",
+    "slug": "moonshine-base-vi",
+    "name": "Moonshine Base (Vietnamese)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "62M",
+    "description": "Vietnamese speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-base-vi",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "vi"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 99,
+    "accuracy_score": 52,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-base-vi-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 77476512
+      },
+      {
+        "filename": "moonshine-base-vi-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 131789472
+      },
+      {
+        "filename": "moonshine-base-vi-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 247657120
+      }
+    ],
+    "primary_file_size_bytes": 77476512,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-base-zh-gguf",
+    "slug": "moonshine-base-zh",
+    "name": "Moonshine Base (Chinese)",
+    "family": "moonshine",
+    "architecture": "moonshine",
+    "parameters": "62M",
+    "description": "Chinese speech-to-text.",
+    "base_model": "UsefulSensors/moonshine-base-zh",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "zh"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 99,
+    "accuracy_score": 32,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-base-zh-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 77476480
+      },
+      {
+        "filename": "moonshine-base-zh-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 131789440
+      },
+      {
+        "filename": "moonshine-base-zh-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 247657088
+      }
+    ],
+    "primary_file_size_bytes": 77476480,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-streaming-small-gguf",
+    "slug": "moonshine-streaming-small",
+    "name": "Moonshine Streaming Small",
+    "family": "moonshine",
+    "architecture": "moonshine_streaming",
+    "parameters": "140M",
+    "description": "English speech-to-text with streaming.",
+    "base_model": "UsefulSensors/moonshine-streaming-small",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": true,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 95,
+    "accuracy_score": 84,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-streaming-small-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 198506848
+      },
+      {
+        "filename": "moonshine-streaming-small-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 282092128
+      },
+      {
+        "filename": "moonshine-streaming-small-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 562146912
+      }
+    ],
+    "primary_file_size_bytes": 198506848,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Live / streaming",
+      "Fastest / low latency",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/moonshine-streaming-medium-gguf",
+    "slug": "moonshine-streaming-medium",
+    "name": "Moonshine Streaming Medium",
+    "family": "moonshine",
+    "architecture": "moonshine_streaming",
+    "parameters": "266M",
+    "description": "English speech-to-text with streaming.",
+    "base_model": "UsefulSensors/moonshine-streaming-medium",
+    "license": "mit",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": true,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "none"
+    },
+    "speed_score": 83,
+    "accuracy_score": 87,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "moonshine-streaming-medium-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 295793568
+      },
+      {
+        "filename": "moonshine-streaming-medium-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 533781408
+      },
+      {
+        "filename": "moonshine-streaming-medium-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 1065204640
+      }
+    ],
+    "primary_file_size_bytes": 295793568,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Live / streaming",
+      "Fast",
+      "Lightweight on-device ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/nemotron-speech-streaming-en-0.6b-gguf",
+    "slug": "nemotron-speech-streaming-en-0.6b",
+    "name": "Nemotron Speech Streaming EN",
+    "family": "nemotron",
+    "architecture": "parakeet",
+    "parameters": "0.6B",
+    "description": "English speech-to-text with streaming, token-level timestamps.",
+    "base_model": "nvidia/nemotron-speech-streaming-en-0.6b",
+    "license": "other",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": true,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 80,
+    "accuracy_score": 86,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "nemotron-speech-streaming-en-0.6b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 475436032
+      },
+      {
+        "filename": "nemotron-speech-streaming-en-0.6b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 538989568
+      },
+      {
+        "filename": "nemotron-speech-streaming-en-0.6b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 600420352
+      },
+      {
+        "filename": "nemotron-speech-streaming-en-0.6b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 729650176
+      },
+      {
+        "filename": "nemotron-speech-streaming-en-0.6b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1237652608
+      },
+      {
+        "filename": "nemotron-speech-streaming-en-0.6b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 2472386176
+      }
+    ],
+    "primary_file_size_bytes": 729650176,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Live / streaming",
+      "Fast",
+      "Streaming multilingual transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-tdt_ctc-110m-gguf",
+    "slug": "parakeet-tdt_ctc-110m",
+    "name": "Parakeet TDT-CTC 110M",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "110M",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "nvidia/parakeet-tdt_ctc-110m",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 98,
+    "accuracy_score": 85,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "parakeet-tdt_ctc-110m-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 89989600
+      },
+      {
+        "filename": "parakeet-tdt_ctc-110m-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 101335520
+      },
+      {
+        "filename": "parakeet-tdt_ctc-110m-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 112311264
+      },
+      {
+        "filename": "parakeet-tdt_ctc-110m-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 135373280
+      },
+      {
+        "filename": "parakeet-tdt_ctc-110m-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 229334560
+      },
+      {
+        "filename": "parakeet-tdt_ctc-110m-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 456524064
+      }
+    ],
+    "primary_file_size_bytes": 135373280,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-ctc-0.6b-gguf",
+    "slug": "parakeet-ctc-0.6b",
+    "name": "Parakeet CTC 0.6B",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "0.6B",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "nvidia/parakeet-ctc-0.6b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 94,
+    "accuracy_score": 88,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "parakeet-ctc-0.6b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 469302464
+      },
+      {
+        "filename": "parakeet-ctc-0.6b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 532544704
+      },
+      {
+        "filename": "parakeet-ctc-0.6b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 593644736
+      },
+      {
+        "filename": "parakeet-ctc-0.6b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 722271424
+      },
+      {
+        "filename": "parakeet-ctc-0.6b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1220181184
+      },
+      {
+        "filename": "parakeet-ctc-0.6b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 2435482816
+      }
+    ],
+    "primary_file_size_bytes": 722271424,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-rnnt-0.6b-gguf",
+    "slug": "parakeet-rnnt-0.6b",
+    "name": "Parakeet RNN-T 0.6B",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "0.6B",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "nvidia/parakeet-rnnt-0.6b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 84,
+    "accuracy_score": 90,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "parakeet-rnnt-0.6b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 476390816
+      },
+      {
+        "filename": "parakeet-rnnt-0.6b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 539714976
+      },
+      {
+        "filename": "parakeet-rnnt-0.6b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 600902048
+      },
+      {
+        "filename": "parakeet-rnnt-0.6b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 729687456
+      },
+      {
+        "filename": "parakeet-rnnt-0.6b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1235969568
+      },
+      {
+        "filename": "parakeet-rnnt-0.6b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 2467033120
+      }
+    ],
+    "primary_file_size_bytes": 729687456,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Highest accuracy",
+      "Fast",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-ctc-1.1b-gguf",
+    "slug": "parakeet-ctc-1.1b",
+    "name": "Parakeet CTC 1.1B",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "1.1B",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "nvidia/parakeet-ctc-1.1b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 83,
+    "accuracy_score": 88,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "parakeet-ctc-1.1b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 818156576
+      },
+      {
+        "filename": "parakeet-ctc-1.1b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 928584736
+      },
+      {
+        "filename": "parakeet-ctc-1.1b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1035248672
+      },
+      {
+        "filename": "parakeet-ctc-1.1b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1259869216
+      },
+      {
+        "filename": "parakeet-ctc-1.1b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 2129368096
+      },
+      {
+        "filename": "parakeet-ctc-1.1b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 4250639392
+      }
+    ],
+    "primary_file_size_bytes": 928584736,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Fast",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-tdt-1.1b-gguf",
+    "slug": "parakeet-tdt-1.1b",
+    "name": "Parakeet TDT 1.1B",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "1.1B",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "nvidia/parakeet-tdt-1.1b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 76,
+    "accuracy_score": 91,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "parakeet-tdt-1.1b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 825248416
+      },
+      {
+        "filename": "parakeet-tdt-1.1b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 935758496
+      },
+      {
+        "filename": "parakeet-tdt-1.1b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1042509472
+      },
+      {
+        "filename": "parakeet-tdt-1.1b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1267288736
+      },
+      {
+        "filename": "parakeet-tdt-1.1b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 2145162976
+      },
+      {
+        "filename": "parakeet-tdt-1.1b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 4282202592
+      }
+    ],
+    "primary_file_size_bytes": 935758496,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Highest accuracy",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-rnnt-1.1b-gguf",
+    "slug": "parakeet-rnnt-1.1b",
+    "name": "Parakeet RNN-T 1.1B",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "1.1B",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "nvidia/parakeet-rnnt-1.1b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 75,
+    "accuracy_score": 91,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "parakeet-rnnt-1.1b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 825244928
+      },
+      {
+        "filename": "parakeet-rnnt-1.1b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 935755008
+      },
+      {
+        "filename": "parakeet-rnnt-1.1b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1042505984
+      },
+      {
+        "filename": "parakeet-rnnt-1.1b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1267285248
+      },
+      {
+        "filename": "parakeet-rnnt-1.1b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 2145156480
+      },
+      {
+        "filename": "parakeet-rnnt-1.1b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 4282189696
+      }
+    ],
+    "primary_file_size_bytes": 935755008,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Highest accuracy",
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/parakeet-tdt_ctc-1.1b-gguf",
+    "slug": "parakeet-tdt_ctc-1.1b",
+    "name": "Parakeet TDT-CTC 1.1B",
+    "family": "parakeet",
+    "architecture": "parakeet",
+    "parameters": "1.1B",
+    "description": "English speech-to-text with token-level timestamps.",
+    "base_model": "nvidia/parakeet-tdt_ctc-1.1b",
+    "license": "cc-by-4.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "token"
+    },
+    "speed_score": 75,
+    "accuracy_score": 88,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "parakeet-tdt_ctc-1.1b-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 825248000
+      },
+      {
+        "filename": "parakeet-tdt_ctc-1.1b-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 935758080
+      },
+      {
+        "filename": "parakeet-tdt_ctc-1.1b-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1042509056
+      },
+      {
+        "filename": "parakeet-tdt_ctc-1.1b-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1267288320
+      },
+      {
+        "filename": "parakeet-tdt_ctc-1.1b-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 2145162560
+      },
+      {
+        "filename": "parakeet-tdt_ctc-1.1b-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 4282202176
+      }
+    ],
+    "primary_file_size_bytes": 935758080,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Realtime-friendly transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/Qwen3-ASR-1.7B-gguf",
+    "slug": "Qwen3-ASR-1.7B",
+    "name": "Qwen3-ASR 1.7B",
+    "family": "qwen3",
+    "architecture": "qwen3_asr",
+    "parameters": "2.0B",
+    "description": "30-language speech-to-text with auto language detection.",
+    "base_model": "Qwen/Qwen3-ASR-1.7B",
+    "license": "apache-2.0",
+    "language_count": 30,
+    "languages": [
+      "zh",
+      "en",
+      "yue",
+      "ar",
+      "de",
+      "fr",
+      "es",
+      "pt",
+      "id",
+      "it",
+      "ko",
+      "ru",
+      "th",
+      "vi",
+      "ja",
+      "tr",
+      "hi",
+      "ms",
+      "nl",
+      "sv",
+      "da",
+      "fi",
+      "pl",
+      "cs",
+      "fil",
+      "fa",
+      "el",
+      "ro",
+      "hu",
+      "mk"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": true,
+      "timestamps": "none"
+    },
+    "speed_score": 38,
+    "accuracy_score": 90,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "Qwen3-ASR-1.7B-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 1319830496
+      },
+      {
+        "filename": "Qwen3-ASR-1.7B-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1517290464
+      },
+      {
+        "filename": "Qwen3-ASR-1.7B-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1692554208
+      },
+      {
+        "filename": "Qwen3-ASR-1.7B-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 2185030624
+      },
+      {
+        "filename": "Qwen3-ASR-1.7B-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 4083087904
+      },
+      {
+        "filename": "Qwen3-ASR-1.7B-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 4091390944
+      }
+    ],
+    "primary_file_size_bytes": 1517290464,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Auto language detect",
+      "Multilingual",
+      "Highest accuracy"
+    ]
+  },
+  {
+    "id": "handy-computer/SenseVoiceSmall-gguf",
+    "slug": "SenseVoiceSmall",
+    "name": "SenseVoice Small",
+    "family": "sensevoice",
+    "architecture": "sensevoice",
+    "parameters": "234M",
+    "description": "5-language speech-to-text with auto language detection.",
+    "base_model": "FunAudioLLM/SenseVoiceSmall",
+    "license": "other",
+    "language_count": 5,
+    "languages": [
+      "zh",
+      "yue",
+      "en",
+      "ja",
+      "ko"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": true,
+      "timestamps": "none"
+    },
+    "speed_score": 98,
+    "accuracy_score": 81,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "SenseVoiceSmall-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 145738304
+      },
+      {
+        "filename": "SenseVoiceSmall-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 172474880
+      },
+      {
+        "filename": "SenseVoiceSmall-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 196438336
+      },
+      {
+        "filename": "SenseVoiceSmall-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 252684608
+      },
+      {
+        "filename": "SenseVoiceSmall-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 470412128
+      },
+      {
+        "filename": "SenseVoiceSmall-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 936617824
+      }
+    ],
+    "primary_file_size_bytes": 252684608,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Auto language detect",
+      "Fastest / low latency"
+    ]
+  },
+  {
+    "id": "handy-computer/Voxtral-Mini-3B-2507-gguf",
+    "slug": "Voxtral-Mini-3B-2507",
+    "name": "Voxtral Mini 3B",
+    "family": "voxtral",
+    "architecture": "voxtral",
+    "parameters": "4.7B",
+    "description": "8-language speech-to-text with translation, auto language detection.",
+    "base_model": "mistralai/Voxtral-Mini-3B-2507",
+    "license": "apache-2.0",
+    "language_count": 8,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "hi"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "none"
+    },
+    "speed_score": 14,
+    "accuracy_score": 88,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "Voxtral-Mini-3B-2507-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 2984721056
+      },
+      {
+        "filename": "Voxtral-Mini-3B-2507-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 3464182432
+      },
+      {
+        "filename": "Voxtral-Mini-3B-2507-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 3869489824
+      },
+      {
+        "filename": "Voxtral-Mini-3B-2507-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 5000084128
+      },
+      {
+        "filename": "Voxtral-Mini-3B-2507-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 9365764768
+      },
+      {
+        "filename": "Voxtral-Mini-3B-2507-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 9376578208
+      }
+    ],
+    "primary_file_size_bytes": 3464182432,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Long-form semantic transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/Voxtral-Small-24B-2507-gguf",
+    "slug": "Voxtral-Small-24B-2507",
+    "name": "Voxtral Small 24B",
+    "family": "voxtral",
+    "architecture": "voxtral",
+    "parameters": "24.3B",
+    "description": "8-language speech-to-text with translation, auto language detection.",
+    "base_model": "mistralai/Voxtral-Small-24B-2507",
+    "license": "apache-2.0",
+    "language_count": 8,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "hi"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "none"
+    },
+    "speed_score": 10,
+    "accuracy_score": 90,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "Voxtral-Small-24B-2507-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 14302261728
+      },
+      {
+        "filename": "Voxtral-Small-24B-2507-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 17138659808
+      },
+      {
+        "filename": "Voxtral-Small-24B-2507-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 19936473568
+      },
+      {
+        "filename": "Voxtral-Small-24B-2507-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 25810383328
+      },
+      {
+        "filename": "Voxtral-Small-24B-2507-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 48537285088
+      },
+      {
+        "filename": "Voxtral-Small-24B-2507-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 48548098528
+      }
+    ],
+    "primary_file_size_bytes": 17138659808,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Highest accuracy",
+      "Long-form semantic transcription"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-tiny-gguf",
+    "slug": "whisper-tiny",
+    "name": "Whisper Tiny",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "38M",
+    "description": "99-language speech-to-text with translation, auto language detection, segment-level timestamps.",
+    "base_model": "openai/whisper-tiny",
+    "license": "apache-2.0",
+    "language_count": 99,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 100,
+    "accuracy_score": 61,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-tiny-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 43621792
+      },
+      {
+        "filename": "whisper-tiny-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 44211616
+      },
+      {
+        "filename": "whisper-tiny-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 44838304
+      },
+      {
+        "filename": "whisper-tiny-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 45981088
+      },
+      {
+        "filename": "whisper-tiny-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 80135360
+      },
+      {
+        "filename": "whisper-tiny-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 152997824
+      }
+    ],
+    "primary_file_size_bytes": 45981088,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "Fastest / low latency",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-tiny.en-gguf",
+    "slug": "whisper-tiny.en",
+    "name": "Whisper Tiny (English)",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "38M",
+    "description": "English speech-to-text with segment-level timestamps.",
+    "base_model": "openai/whisper-tiny.en",
+    "license": "apache-2.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "segment"
+    },
+    "speed_score": 100,
+    "accuracy_score": 68,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-tiny.en-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 43545248
+      },
+      {
+        "filename": "whisper-tiny.en-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 44135072
+      },
+      {
+        "filename": "whisper-tiny.en-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 44761760
+      },
+      {
+        "filename": "whisper-tiny.en-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 45904544
+      },
+      {
+        "filename": "whisper-tiny.en-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 80058464
+      },
+      {
+        "filename": "whisper-tiny.en-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 152920160
+      }
+    ],
+    "primary_file_size_bytes": 45904544,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-base-gguf",
+    "slug": "whisper-base",
+    "name": "Whisper Base",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "73M",
+    "description": "99-language speech-to-text with translation, auto language detection, segment-level timestamps.",
+    "base_model": "openai/whisper-base",
+    "license": "apache-2.0",
+    "language_count": 99,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 99,
+    "accuracy_score": 71,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-base-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 58870848
+      },
+      {
+        "filename": "whisper-base-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 63786048
+      },
+      {
+        "filename": "whisper-base-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 67865664
+      },
+      {
+        "filename": "whisper-base-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 84962880
+      },
+      {
+        "filename": "whisper-base-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 151145760
+      },
+      {
+        "filename": "whisper-base-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 292335904
+      }
+    ],
+    "primary_file_size_bytes": 84962880,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "Fastest / low latency",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-base.en-gguf",
+    "slug": "whisper-base.en",
+    "name": "Whisper Base (English)",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "73M",
+    "description": "English speech-to-text with segment-level timestamps.",
+    "base_model": "openai/whisper-base.en",
+    "license": "apache-2.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "segment"
+    },
+    "speed_score": 99,
+    "accuracy_score": 76,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-base.en-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 58794272
+      },
+      {
+        "filename": "whisper-base.en-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 63709472
+      },
+      {
+        "filename": "whisper-base.en-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 67789088
+      },
+      {
+        "filename": "whisper-base.en-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 84886208
+      },
+      {
+        "filename": "whisper-base.en-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 151068608
+      },
+      {
+        "filename": "whisper-base.en-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 292257728
+      }
+    ],
+    "primary_file_size_bytes": 84886208,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fastest / low latency",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-small.en-gguf",
+    "slug": "whisper-small.en",
+    "name": "Whisper Small (English)",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "242M",
+    "description": "English speech-to-text with segment-level timestamps.",
+    "base_model": "openai/whisper-small.en",
+    "license": "apache-2.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "segment"
+    },
+    "speed_score": 80,
+    "accuracy_score": 81,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-small.en-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 171553856
+      },
+      {
+        "filename": "whisper-small.en-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 193672256
+      },
+      {
+        "filename": "whisper-small.en-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 212030528
+      },
+      {
+        "filename": "whisper-small.en-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 269674144
+      },
+      {
+        "filename": "whisper-small.en-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 492810784
+      },
+      {
+        "filename": "whisper-small.en-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 968835616
+      }
+    ],
+    "primary_file_size_bytes": 269674144,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Fast",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-small-gguf",
+    "slug": "whisper-small",
+    "name": "Whisper Small",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "242M",
+    "description": "99-language speech-to-text with translation, auto language detection, segment-level timestamps.",
+    "base_model": "openai/whisper-small",
+    "license": "apache-2.0",
+    "language_count": 99,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 78,
+    "accuracy_score": 80,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-small-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 171630656
+      },
+      {
+        "filename": "whisper-small-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 193749056
+      },
+      {
+        "filename": "whisper-small-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 212107328
+      },
+      {
+        "filename": "whisper-small-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 269751136
+      },
+      {
+        "filename": "whisper-small-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 492888480
+      },
+      {
+        "filename": "whisper-small-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 968914848
+      }
+    ],
+    "primary_file_size_bytes": 269751136,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-medium.en-gguf",
+    "slug": "whisper-medium.en",
+    "name": "Whisper Medium (English)",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "764M",
+    "description": "English speech-to-text with segment-level timestamps.",
+    "base_model": "openai/whisper-medium.en",
+    "license": "apache-2.0",
+    "language_count": 1,
+    "languages": [
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": false,
+      "lang_detect": false,
+      "timestamps": "segment"
+    },
+    "speed_score": 44,
+    "accuracy_score": 83,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-medium.en-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 504025856
+      },
+      {
+        "filename": "whisper-medium.en-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 582669056
+      },
+      {
+        "filename": "whisper-medium.en-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 647942912
+      },
+      {
+        "filename": "whisper-medium.en-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 831460928
+      },
+      {
+        "filename": "whisper-medium.en-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1541853248
+      },
+      {
+        "filename": "whisper-medium.en-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 3057356864
+      }
+    ],
+    "primary_file_size_bytes": 831460928,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-large-v3-turbo-gguf",
+    "slug": "whisper-large-v3-turbo",
+    "name": "Whisper Large v3 Turbo",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "809M",
+    "description": "100-language speech-to-text with translation, auto language detection, segment-level timestamps.",
+    "base_model": "openai/whisper-large-v3-turbo",
+    "license": "apache-2.0",
+    "language_count": 100,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su",
+      "yue"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 35,
+    "accuracy_score": 87,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q8_0",
+    "files": [
+      {
+        "filename": "whisper-large-v3-turbo-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 536069792
+      },
+      {
+        "filename": "whisper-large-v3-turbo-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 619628192
+      },
+      {
+        "filename": "whisper-large-v3-turbo-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 692536992
+      },
+      {
+        "filename": "whisper-large-v3-turbo-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 886381824
+      },
+      {
+        "filename": "whisper-large-v3-turbo-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 1636749024
+      }
+    ],
+    "primary_file_size_bytes": 886381824,
+    "primary_quant": "Q8_0",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-large-v3-gguf",
+    "slug": "whisper-large-v3",
+    "name": "Whisper Large v3",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "1.5B",
+    "description": "100-language speech-to-text with translation, auto language detection, segment-level timestamps.",
+    "base_model": "openai/whisper-large-v3",
+    "license": "apache-2.0",
+    "language_count": 100,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su",
+      "yue"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 23,
+    "accuracy_score": 89,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "whisper-large-v3-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 997303008
+      },
+      {
+        "filename": "whisper-large-v3-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1161143008
+      },
+      {
+        "filename": "whisper-large-v3-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1297130208
+      },
+      {
+        "filename": "whisper-large-v3-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1668741440
+      },
+      {
+        "filename": "whisper-large-v3-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 3107236640
+      }
+    ],
+    "primary_file_size_bytes": 1161143008,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-large-gguf",
+    "slug": "whisper-large",
+    "name": "Whisper Large",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "1.5B",
+    "description": "99-language speech-to-text with translation, auto language detection, segment-level timestamps.",
+    "base_model": "openai/whisper-large",
+    "license": "apache-2.0",
+    "language_count": 99,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 23,
+    "accuracy_score": 83,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "whisper-large-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 996526048
+      },
+      {
+        "filename": "whisper-large-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1160366048
+      },
+      {
+        "filename": "whisper-large-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1296353248
+      },
+      {
+        "filename": "whisper-large-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1667964192
+      },
+      {
+        "filename": "whisper-large-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 3106458176
+      },
+      {
+        "filename": "whisper-large-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 6175245376
+      }
+    ],
+    "primary_file_size_bytes": 1160366048,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/whisper-large-v2-gguf",
+    "slug": "whisper-large-v2",
+    "name": "Whisper Large v2",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "1.5B",
+    "description": "99-language speech-to-text with translation, auto language detection, segment-level timestamps.",
+    "base_model": "openai/whisper-large-v2",
+    "license": "apache-2.0",
+    "language_count": 99,
+    "languages": [
+      "en",
+      "zh",
+      "de",
+      "es",
+      "ru",
+      "ko",
+      "fr",
+      "ja",
+      "pt",
+      "tr",
+      "pl",
+      "ca",
+      "nl",
+      "ar",
+      "sv",
+      "it",
+      "id",
+      "hi",
+      "fi",
+      "vi",
+      "he",
+      "uk",
+      "el",
+      "ms",
+      "cs",
+      "ro",
+      "da",
+      "hu",
+      "ta",
+      "no",
+      "th",
+      "ur",
+      "hr",
+      "bg",
+      "lt",
+      "la",
+      "mi",
+      "ml",
+      "cy",
+      "sk",
+      "te",
+      "fa",
+      "lv",
+      "bn",
+      "sr",
+      "az",
+      "sl",
+      "kn",
+      "et",
+      "mk",
+      "br",
+      "eu",
+      "is",
+      "hy",
+      "ne",
+      "mn",
+      "bs",
+      "kk",
+      "sq",
+      "sw",
+      "gl",
+      "mr",
+      "pa",
+      "si",
+      "km",
+      "sn",
+      "yo",
+      "so",
+      "af",
+      "oc",
+      "ka",
+      "be",
+      "tg",
+      "sd",
+      "gu",
+      "am",
+      "yi",
+      "lo",
+      "uz",
+      "fo",
+      "ht",
+      "ps",
+      "tk",
+      "nn",
+      "mt",
+      "sa",
+      "lb",
+      "my",
+      "bo",
+      "tl",
+      "mg",
+      "as",
+      "tt",
+      "haw",
+      "ln",
+      "ha",
+      "ba",
+      "jw",
+      "su"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 23,
+    "accuracy_score": 84,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "whisper-large-v2-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 996526080
+      },
+      {
+        "filename": "whisper-large-v2-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1160366080
+      },
+      {
+        "filename": "whisper-large-v2-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1296353280
+      },
+      {
+        "filename": "whisper-large-v2-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1667964224
+      },
+      {
+        "filename": "whisper-large-v2-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 3106458208
+      },
+      {
+        "filename": "whisper-large-v2-F32.gguf",
+        "quant": "F32",
+        "size_bytes": 6175245408
+      }
+    ],
+    "primary_file_size_bytes": 1160366080,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "Wide multilingual coverage",
+      "General-purpose multilingual ASR"
+    ]
+  },
+  {
+    "id": "handy-computer/Breeze-ASR-25-gguf",
+    "slug": "Breeze-ASR-25",
+    "name": "Breeze-ASR-25",
+    "family": "whisper",
+    "architecture": "whisper",
+    "parameters": "1.5B",
+    "description": "Optimized for Taiwanese Mandarin. Code-switching support.",
+    "base_model": "MediaTek-Research/Breeze-ASR-25",
+    "license": "apache-2.0",
+    "language_count": 2,
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "capabilities": {
+      "streaming": false,
+      "translate": true,
+      "lang_detect": true,
+      "timestamps": "segment"
+    },
+    "speed_score": 23,
+    "accuracy_score": 86,
+    "recommended": false,
+    "recommended_rank": null,
+    "default_quant": "Q5_K_M",
+    "files": [
+      {
+        "filename": "Breeze-ASR-25-Q4_K_M.gguf",
+        "quant": "Q4_K_M",
+        "size_bytes": 996526080
+      },
+      {
+        "filename": "Breeze-ASR-25-Q5_K_M.gguf",
+        "quant": "Q5_K_M",
+        "size_bytes": 1160366080
+      },
+      {
+        "filename": "Breeze-ASR-25-Q6_K.gguf",
+        "quant": "Q6_K",
+        "size_bytes": 1296353280
+      },
+      {
+        "filename": "Breeze-ASR-25-Q8_0.gguf",
+        "quant": "Q8_0",
+        "size_bytes": 1667964224
+      },
+      {
+        "filename": "Breeze-ASR-25-BF16.gguf",
+        "quant": "BF16",
+        "size_bytes": 3096013408
+      },
+      {
+        "filename": "Breeze-ASR-25-F16.gguf",
+        "quant": "F16",
+        "size_bytes": 3106458208
+      }
+    ],
+    "primary_file_size_bytes": 1160366080,
+    "primary_quant": "Q5_K_M",
+    "use_cases": [
+      "Speech translation",
+      "Auto language detect",
+      "General-purpose multilingual ASR"
+    ]
+  }
+]

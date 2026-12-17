@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta name="google" content="notranslate" />
+  <title>Transcribe Arena · ASR Models</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><div class="brand-mark"></div><span>Transcribe Arena</span></div>
+      <nav class="top-links">
+        <a class="active" href="#overview">Leaderboards</a>
+        <a href="#streaming">Streaming</a>
+        <a href="#multilingual">Multilingual</a>
+        <a href="#translation">Translation</a>
+        <a href="#lightweight">Lightweight</a>
+        <a href="#quality">Quality</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button class="lang-toggle" id="langToggle" title="Switch language">EN</button>
+        <a class="console-link" href="#catalog">Explore catalog</a>
+      </div>
+    </div>
+  </div>
+
+  <main class="page-shell">
+    <div class="eyebrow">ASR models · benchmark-style arena prototype</div>
+    <div class="secondary-strip card">
+      <div class="secondary-strip-inner">
+        <span class="secondary-label">Clusters</span>
+        <a href="#streaming" class="secondary-link">Live / streaming</a>
+        <a href="#multilingual" class="secondary-link">Multilingual</a>
+        <a href="#translation" class="secondary-link">Translation</a>
+        <a href="#lightweight" class="secondary-link">On-device</a>
+        <a href="#quality" class="secondary-link">Quality-first</a>
+        <a href="#specialists" class="secondary-link">Model families</a>
+      </div>
+    </div>
+
+    <section class="hero" id="overview">
+      <div class="hero-copy">
+        <h1>Compare ASR models the way people compare frontier LLMs.</h1>
+        <p>
+          <b>Transcribe Arena</b> is a curated index of open ASR models built on top of the Handy catalog.
+          Filter by language, family, and capabilities; compare up to three models side-by-side; download the artifacts you want.
+        </p>
+        <div class="toolbar">
+          <button class="metric-toggle active" data-global-metric="overall">Overall</button>
+          <button class="metric-toggle" data-global-metric="accuracy">Accuracy</button>
+          <button class="metric-toggle" data-global-metric="speed">Speed</button>
+          <button class="metric-toggle" data-global-metric="languages">Languages</button>
+          <select class="select" id="languageSelect"><option value="all">All languages</option></select>
+          <select class="select" id="familySelect"><option value="all">All families</option></select>
+          <select class="select" id="capabilitySelect"><option value="all">All capabilities</option><option value="streaming">Streaming</option><option value="translate">Translation</option><option value="lang_detect">Lang detect</option></select>
+          <input type="text" class="select" id="searchInput" placeholder="Search model..." style="min-width:160px;" />
+        </div>
+        <div id="activeFilters" class="active-filters"></div>
+      </div>
+      <aside class="hero-metrics card" id="heroMetrics"></aside>
+    </section>
+
+    <div class="section-stack" id="clusterContainer"></div>
+
+    <section class="card table-card" id="methodology">
+      <div class="table-top">
+        <div>
+          <div class="panel-title">Methodology</div>
+          <div class="panel-sub">How scores are produced and how to read this catalog arena.</div>
+        </div>
+        <button class="share-btn" id="shareBtn">Share</button>
+      </div>
+      <div style="padding:0 18px 18px;">
+        <p style="color:var(--muted);line-height:1.65;margin:0 0 14px;">This site is a catalog arena, not a live benchmark. The scores come from Handy's curated model catalog.</p>
+        <ul style="color:var(--muted);line-height:1.7;margin:0 0 14px;padding-left:20px;">
+          <li><b>Accuracy score</b> — ranges 0–100. Higher is better.</li>
+          <li><b>Speed score</b> — ranges 0–100. Higher is faster.</li>
+        </ul>
+        <p style="color:var(--muted);line-height:1.65;margin:0 0 10px;">These numbers reflect Handy's own curation and editorial judgement, not an independent WER/CER sweep across standard datasets.</p>
+        <p style="color:var(--muted);line-height:1.65;margin:0 0 10px;">Use them as a directional filter when comparing families, not as a final procurement metric.</p>
+        <p style="color:var(--muted);line-height:1.65;margin:0;">A future version will add live transcription runs, side-by-side samples, and measured latency numbers.</p>
+        <div class="footer-note" style="margin-top:16px;">Catalog synced from <a class="model-link" href="https://github.com/cjpais/Handy" target="_blank" rel="noreferrer">cjpais/Handy</a>.</div>
+      </div>
+    </section>
+
+    <section class="card table-card" id="compare">
+      <div class="table-top">
+        <div>
+          <div class="panel-title">Compare models</div>
+          <div class="panel-sub">Select up to 3 models in the catalog below to compare side-by-side.</div>
+        </div>
+        <div class="badge" id="compareCount">0 selected</div>
+      </div>
+      <div id="comparePanel" style="padding:0 18px 18px;">
+        <p style="color:var(--muted);line-height:1.65;margin:0;">No models selected. Use the checkboxes in the catalog table to add models here.</p>
+      </div>
+    </section>
+
+    <section class="card table-card" id="catalog">
+      <div class="table-top">
+        <div>
+          <div class="panel-title">Full model catalog</div>
+          <div class="panel-sub">Every model visible from the Handy catalog, with click-through to a dedicated model page.</div>
+        </div>
+        <div class="badge" id="catalogCount">0 models</div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Compare</th>
+              <th>Model</th>
+              <th>Family</th>
+              <th>Languages</th>
+              <th>Capabilities</th>
+              <th>Accuracy rank</th>
+              <th>Size</th>
+              <th>Primary use</th>
+              <th>Download</th>
+            </tr>
+          </thead>
+          <tbody id="catalogRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card table-card" id="sources">
+      <div class="table-top">
+        <div>
+          <div class="panel-title">Where the site data comes from</div>
+          <div class="panel-sub">Transcribe Arena is built on top of Handy's curated catalog layer, plus upstream model repositories and documentation surfaces.</div>
+        </div>
+      </div>
+      <div class="cluster-cards" style="padding: 0 18px 18px;">
+        <div class="card small-card">
+          <div class="small-title">Handy GitHub repo</div>
+          <div class="small-meta">Primary production source. We use the Handy catalog and its curation logic rather than raw model search.</div>
+          <div class="footer-note" style="margin-top:12px;">Includes catalog generation, editorial descriptions, recommended picks, and release-level updates.<br><br><a class="model-link" href="https://github.com/cjpais/Handy" target="_blank" rel="noreferrer">Open cjpais/Handy →</a></div>
+        </div>
+        <div class="card small-card">
+          <div class="small-title">Upstream repositories</div>
+          <div class="small-meta">The real storage/download layer for model artifacts: GGUF files, quant variants, model cards, and repo-level metadata.</div>
+        </div>
+        <div class="card small-card">
+          <div class="small-title">transcribe.cpp model docs</div>
+          <div class="small-meta">Technical documentation layer for model families, architectures, and future methodology/family pages on this site.</div>
+          <div class="footer-note" style="margin-top:12px;">Best source for richer family descriptions beyond the lightweight catalog card text.<br><br><a class="model-link" href="https://github.com/handy-computer/transcribe.cpp/tree/main/docs/models" target="_blank" rel="noreferrer">Open docs/models →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section card" id="faq">
+      <div class="table-top">
+        <div>
+          <div class="panel-title">FAQ</div>
+          <div class="panel-sub">Questions the final public site should answer for users choosing transcription models.</div>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details><summary>How should I choose between speed and accuracy?</summary><p>Use cluster-specific rankings. Fast streaming and lightweight charts are for operational speed; quality and multilingual charts are for final-output selection.</p></details>
+        <details><summary>Is this a real benchmark or a model catalog?</summary><p>This version is a catalog arena built from Handy model metadata. It is designed so a future benchmark layer can plug in live runs, WER, latency, and side-by-side transcription results.</p></details>
+        <details><summary>How do I know which model is good for interviews or lectures?</summary><p>That logic can be layered on top of these model families later: lecture backbone, dialogue specialist, streaming live capture, multilingual fallback, and so on.</p></details>
+        <details><summary>Can this later become a product where users try transcription live?</summary><p>Yes. The separate model pages are structured to become landing pages for live demo, pricing, and orchestration-based transcription flows.</p></details>
+        <details><summary>Why not pull everything directly from model hubs?</summary><p>Because raw model-hub search is wider but much noisier. Handy already normalizes a compatible subset, shapes descriptions, preferred quants, and recommendation logic, so it is a better production source for this site.</p></details>
+        <details><summary>Can the site expand beyond Handy later?</summary><p>Yes. A sensible next layer is a watchlist of upstream ASR models that are interesting but are not yet part of Handy's curated ecosystem.</p></details>
+      </div>
+    </section>
+
+    <section class="cta-section card">
+      <div class="cta-copy">
+        <div>
+          <div class="panel-title">Want to evaluate your model?</div>
+          <div class="panel-sub">This arena structure is ready for future live transcription tests, side-by-side model trials, and paid transcription flows.</div>
+        </div>
+        <a class="console-link" href="#catalog">Open model catalog</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="site-footer-brand"><div class="brand-mark"></div><span>Transcribe Arena</span></div>
+      <div class="site-footer-links">
+        <a href="#overview">Leaderboards</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#sources">Sources</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/cjpais/Handy" target="_blank" rel="noreferrer">Handy</a>
+        
+      </div>
+      <div class="footer-note" style="margin-top:12px;">Built on Handy · Maintained for the open-source ASR community</div>
+    </footer>
+    <div class="footer-spacer"></div>
+  </main>
+
+  <div class="tooltip" id="tooltip"></div>
+  <script src="data/models.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

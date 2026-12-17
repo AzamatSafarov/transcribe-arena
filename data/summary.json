@@ -1,0 +1,22 @@
+{
+  "model_count": 65,
+  "language_count": 103,
+  "families": [
+    "canary",
+    "cohere",
+    "fun",
+    "gigaam",
+    "granite",
+    "medasr",
+    "moonshine",
+    "nemotron",
+    "parakeet",
+    "qwen3",
+    "sensevoice",
+    "voxtral",
+    "whisper"
+  ],
+  "streaming_count": 7,
+  "translation_count": 17,
+  "lang_detect_count": 17
+}
